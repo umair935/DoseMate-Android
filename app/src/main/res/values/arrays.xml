@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="medicine_forms">
+        <item>Tablet</item>
+        <item>Capsule</item>
+        <item>Syrup</item>
+        <item>Injection</item>
+        <item>Drops</item>
+        <item>Inhaler</item>
+        <item>Cream</item>
+        <item>Sachet</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="color_names">
+        <item>Teal</item>
+        <item>Blue</item>
+        <item>Purple</item>
+        <item>Pink</item>
+        <item>Orange</item>
+        <item>Green</item>
+    </string-array>
+</resources>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DoseMate</string>
+    <string name="app_tagline">Never miss a dose again</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="undo">Undo</string>
+    <string name="percent">%1$d%%</string>
+    <string name="minutes_fmt">%1$d minutes</string>
+    <string name="cd_back">Back</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">Welcome back</string>
+    <string name="login_subtitle">Sign in to see today\'s medicines</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="full_name">Full name</string>
+    <string name="login">Sign in</string>
+    <string name="register">Create account</string>
+    <string name="no_account">New to DoseMate?</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="create_account_title">Create your account</string>
+    <string name="create_account_subtitle">Your data stays on this phone.</string>
+    <string name="password_helper">At least 8 characters, with a letter and a number</string>
+    <string name="agree_terms">I agree to the</string>
+    <string name="privacy_policy_link">Privacy Policy</string>
+    <string name="welcome_user">Welcome, %1$s!</string>
+    <string name="err_email">Enter a valid email address</string>
+    <string name="err_password_required">Enter your password</string>
+    <string name="err_invalid_login">Email or password is incorrect</string>
+    <string name="err_name">Enter your name (at least 2 letters)</string>
+    <string name="err_password_weak">Use 8+ characters with a letter and a number</string>
+    <string name="err_password_match">Passwords do not match</string>
+    <string name="err_terms">Please accept the Privacy Policy to continue</string>
+    <string name="err_email_taken">An account with this email already exists</string>
+
+    <!-- Tabs -->
+    <string name="tab_today">Today</string>
+    <string name="tab_medicines">Medicines</string>
+    <string name="tab_history">History</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Today -->
+    <string name="greeting_morning">Good morning, %1$s</string>
+    <string name="greeting_afternoon">Good afternoon, %1$s</string>
+    <string name="greeting_evening">Good evening, %1$s</string>
+    <string name="progress_fraction">%1$d/%2$d</string>
+    <string name="progress_label">taken</string>
+    <string name="next_none">No doses scheduled today</string>
+    <string name="next_dose">Next: %1$s at %2$s</string>
+    <string name="next_all_done">All done for today. Great job!</string>
+    <string name="todays_doses">Today\'s doses</string>
+    <string name="take">Take</string>
+    <string name="skip">Skip</string>
+    <string name="dose_detail">%1$s · %2$s</string>
+    <string name="status_taken">Taken</string>
+    <string name="status_skipped">Skipped</string>
+    <string name="status_missed">Missed</string>
+    <string name="status_due">Due now</string>
+    <string name="status_upcoming">Upcoming</string>
+    <string name="marked_taken">%1$s marked as taken</string>
+    <string name="marked_skipped">%1$s skipped</string>
+    <string name="add_medicine_fab">Add medicine</string>
+    <string name="empty_today_title">Nothing to take today</string>
+    <string name="empty_today_text">Add your first medicine and DoseMate will remind you at the right time.</string>
+    <string name="notif_off_title">Reminders are switched off</string>
+    <string name="notif_off_text">Allow notifications so DoseMate can remind you.</string>
+    <string name="enable">Enable</string>
+    <string name="notif_denied">Without notifications you won\'t get dose reminders. You can enable them in Profile.</string>
+
+    <!-- Medicines -->
+    <string name="search_medicines">Search medicines</string>
+    <string name="badge_ended">Course ended</string>
+    <string name="badge_paused">Paused</string>
+    <string name="badge_refill">Refill soon</string>
+    <string name="empty_meds_title">No medicines yet</string>
+    <string name="empty_meds_text">Tap \"Add medicine\" to set up your first reminder.</string>
+    <string name="empty_search_title">No matches</string>
+    <string name="empty_search_text">Try a different name.</string>
+
+    <!-- Add / edit -->
+    <string name="add_medicine">Add medicine</string>
+    <string name="edit_medicine">Edit medicine</string>
+    <string name="section_details">Medicine details</string>
+    <string name="medicine_name">Medicine name</string>
+    <string name="dosage">Dosage (e.g. 500 mg, 1 tablet)</string>
+    <string name="form">Form</string>
+    <string name="section_times">Reminder times</string>
+    <string name="add_time">Add time</string>
+    <string name="err_no_times">Add at least one reminder time</string>
+    <string name="pick_time">Reminder time</string>
+    <string name="err_duplicate_time">That time is already added</string>
+    <string name="err_max_times">You can add up to %1$d times</string>
+    <string name="cd_remove_time">Remove %1$s</string>
+    <string name="section_schedule">Schedule</string>
+    <string name="start_date">Start date</string>
+    <string name="starts_on">Starts %1$s</string>
+    <string name="ongoing">Ongoing</string>
+    <string name="fixed_days">For a number of days</string>
+    <string name="number_of_days">Number of days</string>
+    <string name="section_stock">Stock &amp; refill</string>
+    <string name="track_stock">Track pills left</string>
+    <string name="track_stock_sub">Get a refill alert before you run out</string>
+    <string name="pills_left">Pills left</string>
+    <string name="refill_at">Alert when at</string>
+    <string name="section_color">Colour</string>
+    <string name="notes">Notes (e.g. after meal)</string>
+    <string name="reminders_active">Reminders on</string>
+    <string name="reminders_active_sub">Turn off to pause this medicine</string>
+    <string name="save_medicine">Save medicine</string>
+    <string name="err_med_name">Enter a name (up to 50 characters)</string>
+    <string name="err_dosage">Enter the dosage</string>
+    <string name="err_form">Choose a form</string>
+    <string name="err_days">Enter 1–365 days</string>
+    <string name="err_stock">Enter 0–9999</string>
+    <string name="err_threshold">Enter 0–999</string>
+    <string name="medicine_added">Medicine added. Reminders are set.</string>
+    <string name="medicine_updated">Medicine updated</string>
+    <string name="medicine_deleted">Medicine deleted</string>
+    <string name="delete_title">Delete %1$s?</string>
+    <string name="delete_message">Its reminders will stop. Your dose history is kept.</string>
+
+    <!-- History -->
+    <string name="adherence_title">7-day adherence</string>
+    <string name="adherence_none">—</string>
+    <string name="adherence_hint_none">Your score appears once doses are due.</string>
+    <string name="adherence_hint_great">Excellent! You\'re right on track.</string>
+    <string name="adherence_hint_good">Good — a few doses slipped this week.</string>
+    <string name="adherence_hint_low">Several doses were missed. Try turning on exact alarms.</string>
+    <string name="taken">Taken</string>
+    <string name="skipped">Skipped</string>
+    <string name="missed">Missed</string>
+    <string name="recent_activity">Recent activity</string>
+    <string name="history_taken_line">%1$s · due %2$s · taken %3$s</string>
+    <string name="history_skipped_line">%1$s · due %2$s · skipped</string>
+    <string name="empty_history">Doses you take or skip will appear here.</string>
+
+    <!-- Profile -->
+    <string name="member_since">Member since %1$s</string>
+    <string name="section_account">Account</string>
+    <string name="section_preferences">Preferences</string>
+    <string name="section_about">About</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="change_password">Change password</string>
+    <string name="theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="reminders">Dose reminders</string>
+    <string name="reminders_sub">Notify me when a dose is due</string>
+    <string name="snooze">Snooze duration</string>
+    <string name="exact_alarms">Exact-time alarms</string>
+    <string name="exact_on">Allowed — reminders ring on the minute</string>
+    <string name="exact_off">Not allowed — reminders may be a few minutes late. Tap to allow.</string>
+    <string name="notification_settings">Notification settings</string>
+    <string name="notification_settings_sub">Sound, vibration and lock screen</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="about">About DoseMate</string>
+    <string name="version_fmt">Version %1$s</string>
+    <string name="about_text">Version %1$s\n\nDoseMate helps you take the right medicine at the right time, track refills and see how well you stick to your treatment.\n\nDoseMate is a reminder tool and does not give medical advice. Always follow your doctor\'s instructions.</string>
+    <string name="logout">Log out</string>
+    <string name="logout_message">Reminders for this account will stop until you sign in again.</string>
+    <string name="delete_account">Delete account</string>
+    <string name="delete_account_sub">Permanently erase your data from this phone</string>
+    <string name="delete_account_message">This permanently deletes your profile, medicines and history from this phone. This cannot be undone.</string>
+    <string name="account_deleted">Your account and data were deleted</string>
+    <string name="age_optional">Age (optional)</string>
+    <string name="phone_optional">Phone (optional)</string>
+    <string name="err_age">Enter an age between 1 and 120</string>
+    <string name="profile_updated">Profile updated</string>
+    <string name="current_password">Current password</string>
+    <string name="new_password">New password</string>
+    <string name="password_changed">Password changed</string>
+    <string name="err_current_password">Current password is incorrect</string>
+
+    <!-- Notifications -->
+    <string name="channel_reminders">Dose reminders</string>
+    <string name="channel_reminders_desc">Alerts when it\'s time to take a medicine</string>
+    <string name="channel_refill">Refill alerts</string>
+    <string name="channel_refill_desc">Alerts when a medicine is running low</string>
+    <string name="notif_title">Time for %1$s</string>
+    <string name="notif_text">%1$s · %2$s · due %3$s</string>
+    <string name="action_taken">Taken</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_snooze_fmt">Snooze %1$d min</string>
+    <string name="refill_title">Refill %1$s soon</string>
+    <plurals name="refill_text">
+        <item quantity="one">Only %1$d dose left.</item>
+        <item quantity="other">Only %1$d doses left.</item>
+    </plurals>
+    <plurals name="stock_left">
+        <item quantity="one">%1$d left</item>
+        <item quantity="other">%1$d left</item>
+    </plurals>
+
+    <string name="privacy_policy_html"><![CDATA[
+<b>Last updated: December 2026</b><br><br>
+DoseMate (\"the app\") is a medicine reminder. This policy explains what the app does with your information.<br><br>
+<b>1. Data we store</b><br>
+Your name, email address, optional age and phone number, the medicines you add (name, dosage, times, notes, stock) and your dose history.<br><br>
+<b>2. Where it is stored</b><br>
+Everything is stored only in a private database on your own phone. DoseMate has no servers, does not use the internet, and does not upload, sell or share your data with anyone. There are no ads and no analytics.<br><br>
+<b>3. Passwords</b><br>
+Your password is never stored. Only a salted, one-way PBKDF2 hash is kept, so the password cannot be read back.<br><br>
+<b>4. Permissions</b><br>
+• <i>Notifications</i> – to remind you when a dose is due.<br>
+• <i>Alarms &amp; reminders</i> – so reminders ring at the exact minute.<br>
+• <i>Run at startup</i> – to restore your reminders after the phone restarts.<br><br>
+<b>5. Deleting your data</b><br>
+Open Profile → Delete account to erase all of your data immediately. Uninstalling the app also removes it.<br><br>
+<b>6. Medical disclaimer</b><br>
+DoseMate is a reminder tool, not a medical device, and does not give medical advice. Always follow the instructions of your doctor or pharmacist.<br><br>
+<b>7. Children</b><br>
+The app is not directed at children under 13.<br><br>
+<b>8. Contact</b><br>
+Questions? Email: your-email@example.com
+]]></string>
+</resources>

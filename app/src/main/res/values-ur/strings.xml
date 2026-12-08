@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DoseMate</string>
+    <string name="app_tagline">اب کوئی خوراک نہیں چھوٹے گی</string>
+
+    <string name="ok">ٹھیک ہے</string>
+    <string name="cancel">منسوخ</string>
+    <string name="save">محفوظ کریں</string>
+    <string name="delete">حذف کریں</string>
+    <string name="undo">واپس</string>
+    <string name="percent">%1$d%%</string>
+    <string name="minutes_fmt">%1$d منٹ</string>
+    <string name="cd_back">واپس</string>
+
+    <string name="welcome_back">خوش آمدید</string>
+    <string name="login_subtitle">آج کی دوائیں دیکھنے کے لیے سائن اِن کریں</string>
+    <string name="email">ای میل</string>
+    <string name="password">پاس ورڈ</string>
+    <string name="confirm_password">پاس ورڈ دوبارہ لکھیں</string>
+    <string name="full_name">پورا نام</string>
+    <string name="login">سائن اِن</string>
+    <string name="register">اکاؤنٹ بنائیں</string>
+    <string name="no_account">DoseMate پر نئے ہیں؟</string>
+    <string name="have_account">پہلے سے اکاؤنٹ ہے؟</string>
+    <string name="create_account_title">اپنا اکاؤنٹ بنائیں</string>
+    <string name="create_account_subtitle">آپ کا ڈیٹا صرف اسی فون پر رہتا ہے۔</string>
+    <string name="password_helper">کم از کم 8 حروف، جن میں ایک حرف اور ایک ہندسہ ہو</string>
+    <string name="agree_terms">میں متفق ہوں</string>
+    <string name="privacy_policy_link">پرائیویسی پالیسی</string>
+    <string name="welcome_user">خوش آمدید، %1$s!</string>
+    <string name="err_email">درست ای میل لکھیں</string>
+    <string name="err_password_required">پاس ورڈ لکھیں</string>
+    <string name="err_invalid_login">ای میل یا پاس ورڈ غلط ہے</string>
+    <string name="err_name">اپنا نام لکھیں (کم از کم 2 حروف)</string>
+    <string name="err_password_weak">8 یا زیادہ حروف استعمال کریں، ایک حرف اور ایک ہندسے کے ساتھ</string>
+    <string name="err_password_match">پاس ورڈ ایک جیسے نہیں ہیں</string>
+    <string name="err_terms">آگے بڑھنے کے لیے پرائیویسی پالیسی قبول کریں</string>
+    <string name="err_email_taken">اس ای میل سے اکاؤنٹ پہلے سے موجود ہے</string>
+
+    <string name="tab_today">آج</string>
+    <string name="tab_medicines">دوائیں</string>
+    <string name="tab_history">ریکارڈ</string>
+    <string name="tab_profile">پروفائل</string>
+
+    <string name="greeting_morning">صبح بخیر، %1$s</string>
+    <string name="greeting_afternoon">سلام، %1$s</string>
+    <string name="greeting_evening">شام بخیر، %1$s</string>
+    <string name="progress_fraction">%1$d/%2$d</string>
+    <string name="progress_label">لی گئیں</string>
+    <string name="next_none">آج کوئی خوراک شیڈول نہیں</string>
+    <string name="next_dose">اگلی: %1$s، %2$s بجے</string>
+    <string name="next_all_done">آج کی سب خوراکیں مکمل۔ شاباش!</string>
+    <string name="todays_doses">آج کی خوراکیں</string>
+    <string name="take">لے لی</string>
+    <string name="skip">چھوڑیں</string>
+    <string name="dose_detail">%1$s · %2$s</string>
+    <string name="status_taken">لے لی</string>
+    <string name="status_skipped">چھوڑ دی</string>
+    <string name="status_missed">رہ گئی</string>
+    <string name="status_due">ابھی لیں</string>
+    <string name="status_upcoming">آنے والی</string>
+    <string name="marked_taken">%1$s لے لی گئی</string>
+    <string name="marked_skipped">%1$s چھوڑ دی گئی</string>
+    <string name="add_medicine_fab">دوا شامل کریں</string>
+    <string name="empty_today_title">آج کوئی دوا نہیں</string>
+    <string name="empty_today_text">اپنی پہلی دوا شامل کریں، DoseMate آپ کو صحیح وقت پر یاد دلائے گا۔</string>
+    <string name="notif_off_title">یاد دہانیاں بند ہیں</string>
+    <string name="notif_off_text">نوٹیفکیشن کی اجازت دیں تاکہ DoseMate یاد دلا سکے۔</string>
+    <string name="enable">اجازت دیں</string>
+    <string name="notif_denied">نوٹیفکیشن کے بغیر یاد دہانی نہیں ملے گی۔ آپ انہیں پروفائل سے آن کر سکتے ہیں۔</string>
+
+    <string name="search_medicines">دوائیں تلاش کریں</string>
+    <string name="badge_ended">کورس مکمل</string>
+    <string name="badge_paused">رُکی ہوئی</string>
+    <string name="badge_refill">جلد خریدیں</string>
+    <string name="empty_meds_title">ابھی کوئی دوا نہیں</string>
+    <string name="empty_meds_text">پہلی یاد دہانی کے لیے \"دوا شامل کریں\" دبائیں۔</string>
+    <string name="empty_search_title">کچھ نہیں ملا</string>
+    <string name="empty_search_text">کوئی اور نام آزمائیں۔</string>
+
+    <string name="add_medicine">دوا شامل کریں</string>
+    <string name="edit_medicine">دوا میں تبدیلی</string>
+    <string name="section_details">دوا کی تفصیل</string>
+    <string name="medicine_name">دوا کا نام</string>
+    <string name="dosage">خوراک (مثلاً 500 mg، 1 گولی)</string>
+    <string name="form">قسم</string>
+    <string name="section_times">یاد دہانی کے اوقات</string>
+    <string name="add_time">وقت شامل کریں</string>
+    <string name="err_no_times">کم از کم ایک وقت شامل کریں</string>
+    <string name="pick_time">یاد دہانی کا وقت</string>
+    <string name="err_duplicate_time">یہ وقت پہلے سے شامل ہے</string>
+    <string name="err_max_times">زیادہ سے زیادہ %1$d اوقات شامل کر سکتے ہیں</string>
+    <string name="cd_remove_time">%1$s ہٹائیں</string>
+    <string name="section_schedule">شیڈول</string>
+    <string name="start_date">شروع کی تاریخ</string>
+    <string name="starts_on">شروع: %1$s</string>
+    <string name="ongoing">مسلسل</string>
+    <string name="fixed_days">مخصوص دنوں کے لیے</string>
+    <string name="number_of_days">دنوں کی تعداد</string>
+    <string name="section_stock">اسٹاک اور ری فل</string>
+    <string name="track_stock">باقی گولیاں گنیں</string>
+    <string name="track_stock_sub">ختم ہونے سے پہلے یاد دہانی پائیں</string>
+    <string name="pills_left">باقی گولیاں</string>
+    <string name="refill_at">اتنی رہ جائیں تو بتائیں</string>
+    <string name="section_color">رنگ</string>
+    <string name="notes">نوٹ (مثلاً کھانے کے بعد)</string>
+    <string name="reminders_active">یاد دہانی آن</string>
+    <string name="reminders_active_sub">اس دوا کو روکنے کے لیے بند کریں</string>
+    <string name="save_medicine">دوا محفوظ کریں</string>
+    <string name="err_med_name">نام لکھیں (50 حروف تک)</string>
+    <string name="err_dosage">خوراک لکھیں</string>
+    <string name="err_form">قسم منتخب کریں</string>
+    <string name="err_days">1 سے 365 دن لکھیں</string>
+    <string name="err_stock">0 سے 9999 لکھیں</string>
+    <string name="err_threshold">0 سے 999 لکھیں</string>
+    <string name="medicine_added">دوا شامل ہو گئی۔ یاد دہانیاں سیٹ ہیں۔</string>
+    <string name="medicine_updated">دوا اپ ڈیٹ ہو گئی</string>
+    <string name="medicine_deleted">دوا حذف ہو گئی</string>
+    <string name="delete_title">%1$s حذف کریں؟</string>
+    <string name="delete_message">اس کی یاد دہانیاں بند ہو جائیں گی۔ آپ کا ریکارڈ محفوظ رہے گا۔</string>
+
+    <string name="adherence_title">7 دن کی پابندی</string>
+    <string name="adherence_none">—</string>
+    <string name="adherence_hint_none">خوراکوں کا وقت آنے پر اسکور نظر آئے گا۔</string>
+    <string name="adherence_hint_great">بہترین! آپ بالکل ٹھیک جا رہے ہیں۔</string>
+    <string name="adherence_hint_good">اچھا — اس ہفتے چند خوراکیں رہ گئیں۔</string>
+    <string name="adherence_hint_low">کئی خوراکیں رہ گئیں۔ \"درست وقت کے الارم\" آن کریں۔</string>
+    <string name="taken">لی گئیں</string>
+    <string name="skipped">چھوڑی گئیں</string>
+    <string name="missed">رہ گئیں</string>
+    <string name="recent_activity">حالیہ سرگرمی</string>
+    <string name="history_taken_line">%1$s · وقت %2$s · لی %3$s</string>
+    <string name="history_skipped_line">%1$s · وقت %2$s · چھوڑ دی</string>
+    <string name="empty_history">جو خوراکیں آپ لیں یا چھوڑیں وہ یہاں نظر آئیں گی۔</string>
+
+    <string name="member_since">رکنیت: %1$s سے</string>
+    <string name="section_account">اکاؤنٹ</string>
+    <string name="section_preferences">ترجیحات</string>
+    <string name="section_about">معلومات</string>
+    <string name="edit_profile">پروفائل میں تبدیلی</string>
+    <string name="change_password">پاس ورڈ تبدیل کریں</string>
+    <string name="theme">تھیم</string>
+    <string name="theme_system">سسٹم کے مطابق</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">ڈارک</string>
+    <string name="reminders">خوراک کی یاد دہانی</string>
+    <string name="reminders_sub">خوراک کا وقت ہونے پر بتائیں</string>
+    <string name="snooze">اسنوز کا دورانیہ</string>
+    <string name="exact_alarms">درست وقت کے الارم</string>
+    <string name="exact_on">اجازت ہے — یاد دہانی بالکل وقت پر بجے گی</string>
+    <string name="exact_off">اجازت نہیں — یاد دہانی چند منٹ دیر سے آ سکتی ہے۔ اجازت کے لیے دبائیں۔</string>
+    <string name="notification_settings">نوٹیفکیشن سیٹنگز</string>
+    <string name="notification_settings_sub">آواز، وائبریشن اور لاک اسکرین</string>
+    <string name="privacy_policy">پرائیویسی پالیسی</string>
+    <string name="about">DoseMate کے بارے میں</string>
+    <string name="version_fmt">ورژن %1$s</string>
+    <string name="about_text">ورژن %1$s\n\nDoseMate آپ کو صحیح وقت پر صحیح دوا لینے، ری فل کا خیال رکھنے اور علاج کی پابندی دیکھنے میں مدد دیتا ہے۔\n\nDoseMate صرف یاد دہانی کا ٹول ہے، طبی مشورہ نہیں دیتا۔ ہمیشہ اپنے ڈاکٹر کی ہدایات پر عمل کریں۔</string>
+    <string name="logout">لاگ آؤٹ</string>
+    <string name="logout_message">دوبارہ سائن اِن کرنے تک اس اکاؤنٹ کی یاد دہانیاں بند رہیں گی۔</string>
+    <string name="delete_account">اکاؤنٹ حذف کریں</string>
+    <string name="delete_account_sub">اس فون سے اپنا ڈیٹا ہمیشہ کے لیے مٹا دیں</string>
+    <string name="delete_account_message">اس سے آپ کا پروفائل، دوائیں اور ریکارڈ اس فون سے ہمیشہ کے لیے مٹ جائیں گے۔ یہ واپس نہیں ہو سکتا۔</string>
+    <string name="account_deleted">آپ کا اکاؤنٹ اور ڈیٹا حذف ہو گیا</string>
+    <string name="age_optional">عمر (اختیاری)</string>
+    <string name="phone_optional">فون (اختیاری)</string>
+    <string name="err_age">1 سے 120 کے درمیان عمر لکھیں</string>
+    <string name="profile_updated">پروفائل اپ ڈیٹ ہو گیا</string>
+    <string name="current_password">موجودہ پاس ورڈ</string>
+    <string name="new_password">نیا پاس ورڈ</string>
+    <string name="password_changed">پاس ورڈ تبدیل ہو گیا</string>
+    <string name="err_current_password">موجودہ پاس ورڈ غلط ہے</string>
+
+    <string name="channel_reminders">خوراک کی یاد دہانی</string>
+    <string name="channel_reminders_desc">دوا لینے کا وقت ہونے پر الرٹ</string>
+    <string name="channel_refill">ری فل الرٹ</string>
+    <string name="channel_refill_desc">دوا ختم ہونے کے قریب ہو تو الرٹ</string>
+    <string name="notif_title">%1$s لینے کا وقت</string>
+    <string name="notif_text">%1$s · %2$s · وقت %3$s</string>
+    <string name="action_taken">لے لی</string>
+    <string name="action_skip">چھوڑیں</string>
+    <string name="action_snooze_fmt">%1$d منٹ بعد</string>
+    <string name="refill_title">%1$s جلد خرید لیں</string>
+    <plurals name="refill_text">
+        <item quantity="one">صرف %1$d خوراک باقی ہے۔</item>
+        <item quantity="other">صرف %1$d خوراکیں باقی ہیں۔</item>
+    </plurals>
+    <plurals name="stock_left">
+        <item quantity="one">%1$d باقی</item>
+        <item quantity="other">%1$d باقی</item>
+    </plurals>
+
+    <string name="privacy_policy_html"><![CDATA[
+<b>آخری تبدیلی: دسمبر 2026</b><br><br>
+DoseMate دوا کی یاد دہانی کی ایپ ہے۔ یہ پالیسی بتاتی ہے کہ ایپ آپ کی معلومات کے ساتھ کیا کرتی ہے۔<br><br>
+<b>1. محفوظ کیا جانے والا ڈیٹا</b><br>
+آپ کا نام، ای میل، اختیاری عمر اور فون نمبر، آپ کی شامل کردہ دوائیں اور خوراکوں کا ریکارڈ۔<br><br>
+<b>2. ڈیٹا کہاں رہتا ہے</b><br>
+سب کچھ صرف آپ کے فون کے اندر ایک نجی ڈیٹا بیس میں رہتا ہے۔ DoseMate کا کوئی سرور نہیں، یہ انٹرنیٹ استعمال نہیں کرتی اور آپ کا ڈیٹا کسی کو نہیں بھیجتی، بیچتی یا شیئر کرتی۔ کوئی اشتہار یا ٹریکنگ نہیں۔<br><br>
+<b>3. پاس ورڈ</b><br>
+آپ کا پاس ورڈ محفوظ نہیں کیا جاتا، صرف اس کا محفوظ PBKDF2 ہیش رکھا جاتا ہے۔<br><br>
+<b>4. اجازتیں</b><br>
+• <i>نوٹیفکیشن</i> – خوراک کا وقت ہونے پر یاد دلانے کے لیے۔<br>
+• <i>الارم اور یاد دہانی</i> – بالکل وقت پر بجنے کے لیے۔<br>
+• <i>فون آن ہونے پر چلنا</i> – ری اسٹارٹ کے بعد یاد دہانیاں بحال کرنے کے لیے۔<br><br>
+<b>5. ڈیٹا حذف کرنا</b><br>
+پروفائل ← اکاؤنٹ حذف کریں سے سارا ڈیٹا فوراً مٹ جاتا ہے۔ ایپ ان انسٹال کرنے سے بھی ڈیٹا ختم ہو جاتا ہے۔<br><br>
+<b>6. طبی وضاحت</b><br>
+DoseMate یاد دہانی کا ٹول ہے، طبی آلہ نہیں، اور طبی مشورہ نہیں دیتی۔ ہمیشہ اپنے ڈاکٹر یا فارماسسٹ کی ہدایات پر عمل کریں۔<br><br>
+<b>7. بچے</b><br>
+یہ ایپ 13 سال سے کم عمر بچوں کے لیے نہیں ہے۔<br><br>
+<b>8. رابطہ</b><br>
+سوالات کے لیے ای میل: your-email@example.com
+]]></string>
+</resources>

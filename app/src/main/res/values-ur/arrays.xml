@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="medicine_forms">
+        <item>گولی</item>
+        <item>کیپسول</item>
+        <item>شربت</item>
+        <item>انجکشن</item>
+        <item>قطرے</item>
+        <item>انہیلر</item>
+        <item>کریم</item>
+        <item>ساشے</item>
+        <item>دیگر</item>
+    </string-array>
+
+    <string-array name="color_names">
+        <item>فیروزی</item>
+        <item>نیلا</item>
+        <item>جامنی</item>
+        <item>گلابی</item>
+        <item>نارنجی</item>
+        <item>سبز</item>
+    </string-array>
+</resources>
