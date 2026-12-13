@@ -14,7 +14,7 @@ android {
     compileSdk 36
 
     defaultConfig {
-        applicationId "com.dosemate.app"   // change to something unique, e.g. com.yourname.dosemate
+        applicationId "com.dosemate.app"
         minSdk 26
         targetSdk 36
         versionCode 1

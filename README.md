@@ -1,45 +1,55 @@
-# DoseMate – Smart Medicine Reminder (Android · Java · XML · Room)
+# DoseMate
 
-DoseMate reminds people to take the right medicine at the right time, lets them mark doses straight from the notification, warns them before pills run out, and shows how well they stick to their treatment.
+An Android app that reminds you to take your medicines on time. You can mark a dose as taken straight from the notification, it warns you before your pills run out, and it shows how well you kept to your treatment over the last week. All data stays on the phone.
+
+[![Android CI](https://github.com/umair935/DoseMate-Android/actions/workflows/android.yml/badge.svg)](https://github.com/umair935/DoseMate-Android/actions/workflows/android.yml)
+![Java](https://img.shields.io/badge/Java-17-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat&logo=android&logoColor=white)
+![Room](https://img.shields.io/badge/Room-SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+
+<p align="center"><img src="store/feature_graphic_1024x500.png" alt="DoseMate" width="640"></p>
 
 ## Features
-| Area | What it does |
-|---|---|
-| Accounts | Register / login, PBKDF2-hashed passwords, edit profile, change password, delete account |
-| Today | Dashboard with greeting, progress ring, next dose, Take / Skip / Undo for each dose |
-| Medicines | Add / edit / delete, search, dosage, form, up to 6 times, start date, ongoing or fixed days, colour, notes, pause |
-| Reminders | Exact alarms (with fallback), notification actions **Taken / Snooze / Skip**, survive reboot & time-zone change |
-| Refill | Optional pill count that drops on every "Taken" and raises a refill alert at your threshold |
-| History | 7-day adherence %, daily bar chart, taken/skipped/missed counts, recent activity log |
-| Settings | Light / dark / system theme, snooze length, reminders on/off, exact-alarm & notification shortcuts |
-| Languages | English + Urdu (follows the phone language; Android 13+ per-app language setting) |
-| Quality | Material 3, edge-to-edge (Android 15+), dark mode, input validation, accessibility labels, R8 shrinking |
-| Tests | 14 JUnit unit tests in `app/src/test` — run with `gradlew test` or right-click the folder → Run Tests |
 
-## Tech
-- **Language:** Java 17 · **UI:** XML layouts + Material Components 3
-- **Database:** Room (SQLite) – tables `users`, `medicines`, `dose_logs`
-- **Background:** AlarmManager + BroadcastReceivers (reminder, notification actions, boot)
-- **minSdk 26 (Android 8.0) · targetSdk 36 (Android 16)** – meets Google Play's current requirement
+- Up to six reminder times per medicine, for an ongoing treatment or a fixed number of days
+- Taken, Snooze and Skip buttons on the notification, with a snooze length you choose
+- A Today screen with a progress ring, the next dose, and Take, Skip and Undo for each dose
+- Optional pill count that goes down on every Taken and sends a refill alert at a level you set
+- History with the last 7 days' adherence, a daily bar chart and taken, skipped and missed counts
+- Medicine details: dosage, form, start date, colour, notes, and pausing reminders
+- Reminders survive a reboot and a time zone change
+- English and Urdu, following the phone's language
+- Local accounts with PBKDF2 password hashes, light and dark themes
+
+## How it works
+
+Each reminder time is booked as an exact alarm with `AlarmManager`. When it fires, `ReminderReceiver` shows the notification and books the next one for that slot first, so a missed broadcast never stops the schedule. If the app does not have permission for exact alarms, it falls back to an inexact alarm that may arrive a few minutes late.
+
+Data is stored in Room in three tables: `users`, `medicines` and `dose_logs`. A dose that is not marked within a set time after it was due counts as missed.
+
+## Tests
+
+14 JUnit tests in `app/src/test` cover the reminder times, course dates, stock counting and input checks.
+
+```bash
+./gradlew testDebugUnitTest
+```
 
 ## Project structure
+
 ```
 app/src/main/java/com/dosemate/app/
-├── DoseMateApp.java              Application: theme + notification channels
-├── data/                         Room entities, DAOs, AppDatabase, DoseRepository
-├── reminder/                     ReminderScheduler, receivers, NotificationHelper
-├── ui/SplashActivity.java        Routes to Login or Home
-├── ui/auth/                      LoginActivity, RegisterActivity
-├── ui/main/MainActivity.java     Bottom navigation host
-├── ui/today/                     TodayFragment, DoseAdapter, DoseItem
-├── ui/medicines/                 MedicinesFragment, MedicineAdapter, AddEditMedicineActivity
-├── ui/history/                   HistoryFragment, HistoryAdapter, WeeklyChartView
-├── ui/profile/                   ProfileFragment, PrivacyPolicyActivity
-└── util/                         Prefs, PasswordUtils, TimeUtils, Validator, UiUtils, AppExecutors
+  DoseMateApp.java   theme and notification channels
+  data/              Room entities, DAOs, database, repository
+  reminder/          alarm scheduling, receivers, notifications
+  ui/                login, today, medicines, history, settings
+  util/              preferences, password hashing, time helpers, validation
 ```
 
-## Run it
-Open the folder in Android Studio → wait for Gradle sync → Run ▶.
+## Getting started
 
-## Publish it
-See **PLAY_STORE_GUIDE.md**. Store graphics, listing text and the privacy policy page are in `store/`.
+Open the project in Android Studio, wait for the Gradle sync and run it on a phone or emulator with Android 8.0 or newer.
+
+## License
+
+MIT
