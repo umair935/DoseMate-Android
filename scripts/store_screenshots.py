@@ -190,8 +190,9 @@ def main():
     sh('cmd statusbar collapse')
 
     sh(f'am start -W -n {PKG}/.ui.main.MainActivity')
+    tap('nav_medicines')
+    tap('nav_today')
     wait_for('tvGreeting')
-    time.sleep(3)
     shot('01-today')
     tap('nav_medicines')
     shot('02-medicines')
