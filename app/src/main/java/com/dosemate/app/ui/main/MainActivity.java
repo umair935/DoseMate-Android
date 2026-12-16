@@ -60,7 +60,8 @@ public class MainActivity extends AppCompatActivity {
         nav.setOnItemReselectedListener(item -> { /* stay */ });
 
         if (savedInstanceState == null) {
-            nav.setSelectedItemId(R.id.nav_today);
+            // Today is already the selected item, so setSelectedItemId would not load it.
+            showTab(R.id.nav_today);
         } else {
             toolbar.setTitle(titleFor(nav.getSelectedItemId()));
         }
