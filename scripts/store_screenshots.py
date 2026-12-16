@@ -39,8 +39,23 @@ def bounds(res_id=None, text=None):
     raise RuntimeError(f'not on screen: {res_id or text}')
 
 
+def wait_for(res_id=None, text=None, timeout=40):
+    end = time.time() + timeout
+    while True:
+        try:
+            return bounds(res_id, text)
+        except RuntimeError:
+            if time.time() > end:
+                print(sh('dumpsys window | grep -E "mCurrentFocus|mFocusedApp"'))
+                print(sh('cat /sdcard/ui.xml')[:3000])
+                shot('debug')
+                raise
+            sh('input keyevent 82')
+            time.sleep(2)
+
+
 def tap(res_id=None, text=None):
-    x, y = bounds(res_id, text)
+    x, y = wait_for(res_id, text)
     sh(f'input tap {x} {y}')
     time.sleep(1.5)
 
@@ -113,6 +128,10 @@ def main():
     adb('root')
     time.sleep(3)
     adb('wait-for-device')
+    while sh('getprop sys.boot_completed') != '1':
+        time.sleep(2)
+    sh('wm dismiss-keyguard')
+    sh('input keyevent 82')
     sh('settings put global auto_time 0')
     sh('setprop persist.sys.timezone Asia/Karachi')
     sh('cmd alarm set-timezone Asia/Karachi')
@@ -126,7 +145,7 @@ def main():
     sh('cmd statusbar collapse')
 
     # Create the account through the app so the database is set up the normal way.
-    sh(f'am start -n {PKG}/.ui.auth.RegisterActivity')
+    print(sh(f'am start -W -n {PKG}/.ui.auth.RegisterActivity'))
     time.sleep(4)
     type_into('etName', 'Ayesha Khan')
     type_into('etEmail', 'ayesha@example.com')
