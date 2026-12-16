@@ -2,7 +2,7 @@ plugins {
     id 'com.android.application'
 }
 
-// Release signing: create keystore.properties in the project root (see PLAY_STORE_GUIDE.md)
+// Release signing: put storeFile, storePassword, keyAlias and keyPassword in keystore.properties (not committed)
 def keystorePropsFile = rootProject.file("keystore.properties")
 def keystoreProps = new Properties()
 if (keystorePropsFile.exists()) {
