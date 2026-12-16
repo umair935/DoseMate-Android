@@ -11,7 +11,7 @@ import time
 from datetime import datetime, timedelta
 
 PKG = 'com.dosemate.app'
-OUT = 'screenshots'
+OUT = 'docs/screenshots'
 DATA = f'/data/data/{PKG}'
 
 

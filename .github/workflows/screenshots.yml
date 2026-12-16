@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   screenshots:
@@ -43,8 +43,12 @@ jobs:
             adb install -r app/build/outputs/apk/debug/app-debug.apk
             python3 scripts/store_screenshots.py
 
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: screenshots
-          path: screenshots/
+      - name: Commit the screenshots
+        run: |
+          git config user.name "Umair Aslam"
+          git config user.email "umairanxari935@gmail.com"
+          git add docs/screenshots
+          git diff --cached --quiet && exit 0
+          git commit -m "Update store screenshots"
+          git pull --rebase origin main
+          git push origin HEAD:main
