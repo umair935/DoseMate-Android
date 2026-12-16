@@ -170,6 +170,16 @@ def main():
     sh(f'chown {owner}:{owner} {DATA}/databases/dosemate.db')
     sh(f'restorecon {DATA}/databases/dosemate.db')
 
+    # Clean status bar with a fixed clock.
+    sh('settings put global sysui_demo_allowed 1')
+    demo = 'am broadcast -a com.android.systemui.demo -e command'
+    sh(f'{demo} enter')
+    sh(f'{demo} clock -e hhmm 1832')
+    sh(f'{demo} battery -e level 86 -e plugged false')
+    sh(f'{demo} network -e wifi show -e level 4')
+    sh(f'{demo} network -e mobile show -e datatype none -e level 4')
+    sh(f'{demo} notifications -e visible false')
+
     # Book the alarms, then wait for the 18:32 reminder.
     sh(f'date {day}1831{year}.30')
     sh(f'am broadcast -a android.intent.action.BOOT_COMPLETED -n {PKG}/.reminder.BootReceiver')
@@ -179,8 +189,9 @@ def main():
     shot('05-notification')
     sh('cmd statusbar collapse')
 
-    sh(f'am start -n {PKG}/.ui.main.MainActivity')
-    time.sleep(4)
+    sh(f'am start -W -n {PKG}/.ui.main.MainActivity')
+    wait_for('tvGreeting')
+    time.sleep(3)
     shot('01-today')
     tap('nav_medicines')
     shot('02-medicines')
