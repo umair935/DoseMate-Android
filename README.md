@@ -7,7 +7,19 @@ An Android app that reminds you to take your medicines on time. You can mark a d
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat&logo=android&logoColor=white)
 ![Room](https://img.shields.io/badge/Room-SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
-<p align="center"><img src="store/feature_graphic_1024x500.png" alt="DoseMate" width="640"></p>
+<p align="center"><img src="docs/images/poster.jpg" alt="DoseMate overview" width="460"></p>
+
+## Screenshots
+
+<p>
+  <img src="docs/images/01-today.jpg" alt="Today's doses at a glance" width="49%">
+  <img src="docs/images/02-notification.jpg" alt="Act right from the notification" width="49%">
+  <img src="docs/images/03-medicines.jpg" alt="Every medicine in one list" width="49%">
+  <img src="docs/images/04-fixed-course.jpg" alt="Ongoing or a fixed course" width="49%">
+  <img src="docs/images/05-history.jpg" alt="A week of adherence" width="49%">
+</p>
+
+The screens in `docs/screenshots` are taken on an Android emulator with sample data by the Store screenshots workflow (`scripts/store_screenshots.py`).
 
 ## Features
 
